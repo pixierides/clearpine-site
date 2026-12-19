@@ -1,0 +1,32 @@
+
+:root{--pine:#1E4D3F;--pine-dark:#163A30;--sage:#A9CBB7;--sage-mid:#7FAE95;--mist:#F3F7F4;--ink:#1B2420;--muted:#4D5B55;--line:#DCE6E0}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:1.0625rem;line-height:1.65;color:var(--ink);background:#fff;overflow-x:clip}
+a{color:var(--pine);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--sage-mid);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--pine);color:#fff;padding:.6rem 1rem}.skip:focus{left:1rem;top:1rem}
+header{border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:1rem;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);font-weight:650;font-size:1.2rem}
+.brand svg{width:22px;height:33px}
+header nav a{color:var(--muted);text-decoration:none;margin-left:1rem;display:inline-block;padding:.5rem 0}
+.w{max-width:760px;margin:0 auto;padding:0 1.25rem}
+main{padding:2.5rem 0 4rem}
+h1{font-size:clamp(1.9rem,5vw,2.6rem);line-height:1.12;letter-spacing:-.02em;margin:0 0 .5rem}
+h2{font-size:1.35rem;letter-spacing:-.01em;margin:2.4rem 0 .5rem}
+h3{font-size:1.08rem;margin:1.6rem 0 .3rem}
+.meta{color:var(--muted);margin:0 0 1.5rem}
+.draft{background:#FFF6DB;border:1px solid #EBD58F;border-radius:12px;padding:.8rem 1rem;font-size:.95rem;margin:0 0 2rem}
+.box{background:var(--mist);border:1px solid var(--line);border-radius:16px;padding:1rem 1.25rem;margin:1.25rem 0}
+.box p{margin:.3rem 0}
+table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}
+th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.55rem .5rem .55rem 0}
+th{font-weight:650}
+.scroll{overflow-x:auto}
+details{border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;margin:.6rem 0}
+summary{cursor:pointer;font-weight:650;padding:.7rem 0;min-height:44px}
+details p,details ol,details ul{margin-top:0}
+.mail{font-size:1.3rem;font-weight:650}
+footer{border-top:1px solid var(--line);padding:1.5rem 0 3rem;color:var(--muted);font-size:.9rem}
+footer a{color:var(--muted);margin-right:1rem}
