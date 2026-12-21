@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Clearpine: small, honest iPhone apps</title>
-<meta name="claude:search" content="Company website for a small iPhone app studio, in a large, clean product-page style. It introduces the studio, then shows its first app, a blood pressure log, with real screens in phone frames, features, pricing, three promises, a plain-language privacy summary and a contact email. Alternating white, near-black and deep green sections with big bold headlines.">
+<meta name="claude:search" content="Company website for a small iPhone app studio, in a large, clean product-page style. It introduces the studio, shows a big card for each app (the first is a blood pressure log, with a phone screenshot) linking to that app's own page, then three promises, a plain-language privacy summary and a contact email.">
 <meta name="description" content="Clearpine LLC is a small Florida studio making simple, private iPhone apps. Our first app, PressureLog, is a blood pressure log with a one-page report for your doctor.">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -45,156 +45,38 @@
       <p class="eyebrow reveal">Clearpine · an independent app studio</p>
       <h1 id="hero-h" class="reveal">Small apps.<br>Big on care.</h1>
       <p class="lead reveal">Simple iPhone apps that do one job well, keep your data on your phone, and charge a fair price.</p>
-      <p class="links reveal"><a class="more" href="#pressurelog">Meet our first app</a><a class="more" href="#promise">Our promise</a></p>
+      <p class="links reveal"><a class="more" href="pressurelog/">Meet our first app</a><a class="more" href="#apps">See our apps</a></p>
     </div>
   </section>
 
   <!-- ============ APPS ============
-       Each app gets: one tile in the #apps list below, and its own block of sections
-       (like the PressureLog sections that follow). Copy the pattern to add an app. -->
-  <section class="apps-strip tone-soft" id="apps" aria-labelledby="apps-h">
+       One .app-card per app. Each app has its own page at /<app>/ built from the same parts as /pressurelog/. -->
+  <section class="apps tone-soft" id="apps" aria-labelledby="apps-h">
     <div class="wrap">
-      <h2 id="apps-h" class="h-sm reveal">Our apps</h2>
-      <ul class="app-list">
-        <li class="app-tile reveal">
-          <a href="#pressurelog">
-            <img src="img/pressurelog/icon-240.webp" alt="" width="64" height="64">
-            <span><strong>PressureLog</strong><span>Blood pressure log</span></span>
-            <span class="pill">Coming soon</span>
-          </a>
-        </li>
-        <li class="app-tile next reveal" aria-label="Next app, in the works">
-          <span class="ghost-icon" aria-hidden="true"></span>
-          <span><strong>Next app</strong><span>In the works</span></span>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ PRESSURELOG ============ -->
-  <section class="pl-hero tone-dark" id="pressurelog" aria-labelledby="pl-h">
-    <div class="wrap center">
-      <img class="app-icon reveal" src="img/pressurelog/icon-240.webp" alt="PressureLog app icon" width="104" height="104">
-      <p class="eyebrow reveal">PressureLog</p>
-      <h2 id="pl-h" class="h-xl reveal">Your blood pressure,<br class="wide"> in one calm place.</h2>
-      <p class="lead reveal">Log a reading in seconds. Share a clear one-page report with your doctor.</p>
-      <p class="reveal"><span class="pill pill-dark">Coming soon to iPhone</span></p>
-    </div>
-    <div class="trio" data-trio>
-      <figure class="phone side left">
-        <img src="img/pressurelog/log.webp" width="732" height="1640" alt="PressureLog's New reading screen: boxes for the top number 138, bottom number 86 and pulse 72 above a large number keypad.">
-      </figure>
-      <figure class="phone main">
-        <img src="img/pressurelog/history.webp" width="732" height="1640" alt="PressureLog's Readings screen: a 7-day average of 135 over 84, then a list of readings by day, each with its time, pulse and a label such as Elevated.">
-      </figure>
-      <figure class="phone side right">
-        <img src="img/pressurelog/report.webp" width="732" height="1640" alt="PressureLog's report preview: a one-page PDF with averages, a chart and a table of readings, with a Share PDF button.">
-      </figure>
-    </div>
-  </section>
-
-  <section class="feature tone-soft" aria-labelledby="f-log">
-    <div class="wrap split">
-      <div class="copy reveal">
-        <p class="eyebrow teal">Log</p>
-        <h2 id="f-log" class="h-lg">Three numbers.<br>A few taps.</h2>
-        <p class="lead">Type the top number, the bottom number and your pulse straight from your cuff. Big keys, big digits, and the time fills itself in.</p>
-      </div>
-      <figure class="phone reveal">
-        <img src="img/pressurelog/log.webp" width="732" height="1640" loading="lazy" alt="The New reading screen with 138, 86 and 72 filled in and a Stage 1 label shown under the numbers.">
-      </figure>
-    </div>
-  </section>
-
-  <section class="feature tone-dark" aria-labelledby="f-trends">
-    <div class="wrap split flip">
-      <div class="copy reveal">
-        <p class="eyebrow teal">Trends</p>
-        <h2 id="f-trends" class="h-lg">See the pattern, not just the number.</h2>
-        <p class="lead">Charts for 7, 30 and 90 days, with morning and evening averages side by side.</p>
-      </div>
-      <figure class="phone reveal">
-        <img src="img/pressurelog/trends-dark.webp" width="732" height="1640" loading="lazy" alt="The Trends screen in dark mode: a 30-day chart of top and bottom numbers, with average, morning, evening, highest and lowest readings below.">
-      </figure>
-    </div>
-  </section>
-
-  <section class="feature" aria-labelledby="f-report">
-    <div class="wrap split">
-      <div class="copy reveal">
-        <p class="eyebrow teal">Doctor report</p>
-        <h2 id="f-report" class="h-lg">One page your doctor can read in a minute.</h2>
-        <p class="lead">Averages, a chart and every reading on a single letter-size PDF. Print it, email it or AirDrop it.</p>
-      </div>
-      <figure class="phone reveal">
-        <img src="img/pressurelog/report.webp" width="732" height="1640" loading="lazy" alt="The report preview: a one-page PDF titled Blood pressure readings with averages, a chart and a table.">
-      </figure>
-    </div>
-  </section>
-
-  <section class="bento-sec tone-soft" aria-labelledby="f-small">
-    <div class="wrap">
-      <h2 id="f-small" class="h-lg center reveal">Thoughtful in the small things.</h2>
-      <div class="bento">
-        <article class="tile tall reveal">
-          <div class="tile-copy">
-            <h3>Labels in plain words</h3>
-            <p>Each reading gets a label from the 2025 American Heart Association ranges, shown with words and bars, not color alone. Tap it to see what it means.</p>
+      <h2 id="apps-h" class="h-lg center reveal">Our apps.</h2>
+      <p class="lead center narrow reveal">One app at a time, each built to the same three promises.</p>
+      <div class="app-cards">
+        <article class="app-card tone-dark reveal">
+          <div class="ac-copy">
+            <img class="ac-icon" src="img/pressurelog/icon-240.webp" alt="" width="72" height="72">
+            <p class="eyebrow">PressureLog <span class="pill pill-dark">Coming soon</span></p>
+            <h3><a class="stretch" href="pressurelog/">Your blood pressure, in one calm place.</a></h3>
+            <p>Log a reading in seconds, see your trends, and share a one-page report with your doctor.</p>
+            <span class="more" aria-hidden="true">Learn more</span>
           </div>
-          <div class="tile-shot"><img src="img/pressurelog/labels.webp" width="732" height="1640" loading="lazy" alt="The What the labels mean screen, listing Normal, Elevated, Stage 1 and Stage 2 with the number range for each."></div>
+          <div class="ac-shot">
+            <figure class="phone"><img src="img/pressurelog/history.webp" width="732" height="1640" loading="lazy" alt="PressureLog's Readings screen with a 7-day average of 135 over 84 and a list of recent readings."></figure>
+          </div>
         </article>
-        <article class="tile reveal">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
-          <h3>Works with Apple Health</h3>
-          <p>Bring in readings your cuff's app saved to Health, and save new ones there if you choose.</p>
-        </article>
-        <article class="tile reveal">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8a2.5 2.5 0 0 0 2.4 2zm7-5-1.7-1.7V10a5.3 5.3 0 0 0-4.3-5.2V4a1 1 0 0 0-2 0v.8A5.3 5.3 0 0 0 6.7 10v5.3L5 17v1h14v-1z"/></svg>
-          <h3>Gentle reminders</h3>
-          <p>Pick a morning and an evening time. That's the whole setup.</p>
-        </article>
-        <article class="tile reveal">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h11v3h-4v12H7V8H3zm11 6h8v2.5h-2.6V20h-2.8v-6.5H14z"/></svg>
-          <h3>Big, readable text</h3>
-          <p>Designed for the largest iPhone text sizes and VoiceOver, with buttons that are easy to hit.</p>
-        </article>
-        <article class="tile reveal">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.8-4.8 1.4 1.4z"/></svg>
-          <h3>No account</h3>
-          <p>No sign-up, no email, no password. Open it and start.</p>
+        <article class="app-card next reveal">
+          <div class="ac-copy">
+            <span class="ghost-icon" aria-hidden="true"></span>
+            <p class="eyebrow">Next app</p>
+            <h3>In the works.</h3>
+            <p>Another small app for an everyday job. Same rules: simple, private and fairly priced.</p>
+          </div>
         </article>
       </div>
-    </div>
-  </section>
-
-  <section class="pricing" aria-labelledby="f-price">
-    <div class="wrap">
-      <h2 id="f-price" class="h-lg center reveal">Free to log.<br>Plus when you need it.</h2>
-      <div class="plans">
-        <article class="plan reveal">
-          <h3>Free</h3>
-          <p class="price">$0</p>
-          <ul class="checks">
-            <li>Log readings and see your history</li>
-            <li>Plain-word labels</li>
-            <li>Reminders</li>
-            <li>Apple Health</li>
-            <li>CSV export</li>
-          </ul>
-        </article>
-        <article class="plan plus reveal">
-          <h3>PressureLog Plus</h3>
-          <p class="price">$34.99<span>/year</span></p>
-          <p class="price-alt">14 days free, then yearly. Or $4.99 a month, or $79.99 once.</p>
-          <ul class="checks">
-            <li>Everything in Free</li>
-            <li>One-page doctor report (PDF)</li>
-            <li>7, 30 and 90 day trend charts</li>
-          </ul>
-        </article>
-      </div>
-      <p class="fine center reveal">We remind you 2 days before a free trial ends. Cancel any time in iPhone Settings.<br>PressureLog is a log, not a medical device. It doesn't measure blood pressure, diagnose or give medical advice.</p>
-      <p class="links center reveal"><a href="pressurelog/support/">Support</a><a href="pressurelog/privacy/">Privacy</a><a href="pressurelog/terms/">Terms</a></p>
     </div>
   </section>
 
