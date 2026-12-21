@@ -3,125 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clearpine — small, honest iPhone apps</title>
-<meta name="claude:search" content="One-page company website for a small app studio. It introduces the studio, shows a coming-soon card for a blood pressure log app, lists three product promises, gives a plain-language privacy summary and a contact email. Deep pine green and sage on white, clean sans-serif type.">
-<meta name="description" content="Clearpine LLC is a small Florida studio making simple, private iPhone apps. Our first app, PressureLog, is a blood pressure log that keeps your readings on your phone.">
-<meta name="theme-color" content="#1E4D3F">
+<title>Clearpine: small, honest iPhone apps</title>
+<meta name="claude:search" content="Company website for a small iPhone app studio, in a large, clean product-page style. It introduces the studio, then shows its first app, a blood pressure log, with real screens in phone frames, features, pricing, three promises, a plain-language privacy summary and a contact email. Alternating white, near-black and deep green sections with big bold headlines.">
+<meta name="description" content="Clearpine LLC is a small Florida studio making simple, private iPhone apps. Our first app, PressureLog, is a blood pressure log with a one-page report for your doctor.">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta property="og:title" content="Clearpine">
 <meta property="og:description" content="Small, honest iPhone apps. First up: PressureLog, a private blood pressure log.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://clearpine.app/">
-<style>
-  :root {
-    --pine: #1E4D3F;
-    --pine-dark: #163A30;
-    --sage: #A9CBB7;
-    --sage-mid: #7FAE95;
-    --mist: #F3F7F4;
-    --ink: #1B2420;
-    --muted: #4D5B55;
-    --line: #DCE6E0;
-    --white: #FFFFFF;
-    --radius: 18px;
-    --max: 1040px;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.6;
-    color: var(--ink);
-    background: var(--white);
-  }
-  a { color: var(--pine); text-underline-offset: 3px; }
-  a:hover { color: var(--pine-dark); }
-  :focus-visible { outline: 3px solid var(--sage-mid); outline-offset: 3px; border-radius: 6px; }
-  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
-  .skip { position: absolute; left: -999px; top: 0; background: var(--pine); color: #fff; padding: .6rem 1rem; z-index: 10; }
-  .skip:focus { left: 1rem; top: 1rem; }
-
-  /* Header */
-  header.site { border-bottom: 1px solid var(--line); background: rgba(255,255,255,.96); position: sticky; top: 0; z-index: 5; }
-  header.site .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 1rem; }
-  .brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--ink); font-weight: 650; font-size: 1.2rem; letter-spacing: -.01em; }
-  .brand svg { width: 22px; height: 33px; flex: none; }
-  nav ul { list-style: none; display: flex; gap: 1.1rem; margin: 0; padding: 0; }
-  nav a { text-decoration: none; color: var(--muted); font-size: .97rem; padding: .5rem 0; display: inline-block; }
-  nav a:hover { color: var(--pine); }
-  @media (max-width: 560px) { nav li.opt { display: none; } }
-
-  /* Hero */
-  .hero { background: linear-gradient(180deg, var(--mist), var(--white)); padding: 4.5rem 0 3.5rem; }
-  .hero h1 { font-size: clamp(2.1rem, 6vw, 3.4rem); line-height: 1.1; letter-spacing: -.025em; margin: 0 0 1rem; max-width: 15ch; }
-  .hero p.lead { font-size: clamp(1.1rem, 2.4vw, 1.3rem); color: var(--muted); max-width: 40rem; margin: 0 0 2rem; }
-  .btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.4rem; border-radius: 999px; background: var(--pine); color: #fff; text-decoration: none; font-weight: 600; }
-  .btn:hover { background: var(--pine-dark); color: #fff; }
-  .btn.ghost { background: transparent; color: var(--pine); border: 1.5px solid var(--pine); margin-left: .5rem; }
-  .btn.ghost:hover { background: var(--mist); color: var(--pine-dark); }
-
-  section { padding: 4rem 0; }
-  section + section { border-top: 1px solid var(--line); }
-  h2 { font-size: clamp(1.6rem, 3.6vw, 2.1rem); letter-spacing: -.02em; line-height: 1.2; margin: 0 0 .75rem; }
-  h3 { font-size: 1.2rem; margin: 0 0 .35rem; letter-spacing: -.01em; }
-  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; font-weight: 700; color: var(--sage-mid); margin: 0 0 .5rem; }
-  .sub { color: var(--muted); max-width: 42rem; margin: 0 0 2rem; }
-
-  /* Principles */
-  .grid { display: grid; gap: 1rem; grid-template-columns: 1fr; }
-  @media (min-width: 720px) { .grid.three { grid-template-columns: repeat(3, 1fr); } }
-  .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem 1.4rem 1.2rem; background: var(--white); }
-  .card p { margin: 0; color: var(--muted); }
-
-  /* App card */
-  .app { display: grid; gap: 1.5rem; grid-template-columns: 1fr; border-radius: 24px; background: var(--mist); padding: 1.75rem; border: 1px solid var(--line); }
-  @media (min-width: 760px) { .app { grid-template-columns: auto 1fr; padding: 2.25rem; } }
-  .app img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 18px rgba(30,77,63,.18); }
-  .badge { display: inline-block; font-size: .8rem; font-weight: 700; color: var(--pine); background: #E1EEE6; border-radius: 999px; padding: .2rem .7rem; margin-bottom: .6rem; }
-  .app h3 { font-size: 1.6rem; }
-  .app p { color: var(--muted); margin: .25rem 0 1rem; max-width: 40rem; }
-  .feat { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .45rem; }
-  @media (min-width: 640px) { .feat { grid-template-columns: 1fr 1fr; column-gap: 1.5rem; } }
-  .feat li { padding-left: 1.6rem; position: relative; }
-  .feat li::before { content: ""; position: absolute; left: 0; top: .5em; width: .75rem; height: .75rem; border-radius: 50%; background: var(--sage-mid); }
-  .fine { font-size: .9rem; color: var(--muted); }
-
-  /* Privacy */
-  .privacy dl { margin: 0; display: grid; gap: 1rem; }
-  .privacy dt { font-weight: 650; }
-  .privacy dd { margin: .2rem 0 0; color: var(--muted); }
-  .note { font-size: .92rem; color: var(--muted); border-left: 3px solid var(--sage); padding: .2rem 0 .2rem 1rem; margin-top: 2rem; }
-
-  /* Contact */
-  .contact { background: var(--pine); color: #EAF2ED; }
-  .contact h2 { color: #fff; }
-  .contact .sub { color: #CFE0D6; }
-  .contact a.mail { color: #fff; font-size: clamp(1.3rem, 3.5vw, 1.7rem); font-weight: 650; text-decoration-color: var(--sage); }
-  .contact .card { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.16); }
-  .contact .card p { color: #CFE0D6; }
-  .contact .card h3 { color: #fff; }
-
-  footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .9rem; }
-  footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
-</style>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Clearpine home">
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Clearpine, back to top">
       <svg viewBox="292 160 440 660" aria-hidden="true"><polygon points="512,180 712,560 312,560" fill="#1E4D3F"/><polygon points="512,800 712,600 312,600" fill="#7FAE95"/></svg>
-      Clearpine
+      <span>Clearpine</span>
     </a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#apps">Apps</a></li>
-        <li class="opt"><a href="#how">How we build</a></li>
+        <li class="opt"><a href="#promise">Promise</a></li>
         <li><a href="#privacy">Privacy</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -130,116 +37,222 @@
 </header>
 
 <main id="main">
-  <div class="hero" id="top">
-    <div class="wrap">
-      <p class="kicker">Clearpine LLC · Florida</p>
-      <h1>Small, honest apps for everyday things.</h1>
-      <p class="lead">We make simple iPhone apps that do one job well, keep your data on your device, and charge a fair price with no tricks.</p>
-      <a class="btn" href="#apps">See our first app</a><a class="btn ghost" href="#contact">Get in touch</a>
-    </div>
-  </div>
 
-  <section id="apps" aria-labelledby="apps-h">
-    <div class="wrap">
-      <p class="kicker">Our apps</p>
-      <h2 id="apps-h">Coming soon to the App Store</h2>
-      <p class="sub">We are a small studio and we build one app at a time.</p>
-
-      <article class="app" aria-labelledby="pl-h">
-        <img src="img/pressurelog-icon.png" alt="PressureLog app icon" width="96" height="96">
-        <div>
-          <span class="badge">Coming soon · iPhone</span>
-          <h3 id="pl-h">PressureLog</h3>
-          <p>A calm, simple blood pressure log. Write down a reading in seconds, see your averages, and share a clear PDF with your doctor. Your readings stay on your iPhone.</p>
-          <ul class="feat">
-            <li>Log a reading in a few taps</li>
-            <li>Averages and trends over time</li>
-            <li>Doctor-ready PDF report</li>
-            <li>Reads and writes Apple Health, if you choose</li>
-            <li>Gentle reminders</li>
-            <li>No account, no sign-up</li>
-          </ul>
-          <p><a href="pressurelog/support/index.html">Support</a> · <a href="pressurelog/privacy/index.html">Privacy</a> · <a href="pressurelog/terms/index.html">Terms</a></p>
-          <p class="fine">Free to log. PressureLog Plus unlocks reports and trends: $4.99 a month, $34.99 a year with a 14-day free trial, or $79.99 once. PressureLog is a log, not a medical device, and doesn't diagnose or give medical advice.</p>
-        </div>
-      </article>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap center">
+      <svg class="hero-mark reveal" viewBox="292 160 440 660" aria-hidden="true"><polygon points="512,180 712,560 312,560" fill="#1E4D3F"/><polygon points="512,800 712,600 312,600" fill="#7FAE95"/></svg>
+      <p class="eyebrow reveal">Clearpine · an independent app studio</p>
+      <h1 id="hero-h" class="reveal">Small apps.<br>Big on care.</h1>
+      <p class="lead reveal">Simple iPhone apps that do one job well, keep your data on your phone, and charge a fair price.</p>
+      <p class="links reveal"><a class="more" href="#pressurelog">Meet our first app</a><a class="more" href="#promise">Our promise</a></p>
     </div>
   </section>
 
-  <section id="how" aria-labelledby="how-h">
+  <!-- ============ APPS ============
+       Each app gets: one tile in the #apps list below, and its own block of sections
+       (like the PressureLog sections that follow). Copy the pattern to add an app. -->
+  <section class="apps-strip tone-soft" id="apps" aria-labelledby="apps-h">
     <div class="wrap">
-      <p class="kicker">How we build</p>
-      <h2 id="how-h">Three promises in every app</h2>
-      <p class="sub">These are the rules we hold ourselves to.</p>
-      <div class="grid three">
-        <div class="card">
-          <h3>Simple on purpose</h3>
-          <p>Each app does one job. Big, readable text, few screens, and nothing you have to learn.</p>
-        </div>
-        <div class="card">
-          <h3>Your data stays yours</h3>
-          <p>Personal data lives on your device. No accounts, no ads, no selling or sharing your information.</p>
-        </div>
-        <div class="card">
-          <h3>Fair, clear pricing</h3>
-          <p>A useful free version, prices shown up front, a reminder before any trial ends, and cancelling is one tap in your Apple settings.</p>
-        </div>
+      <h2 id="apps-h" class="h-sm reveal">Our apps</h2>
+      <ul class="app-list">
+        <li class="app-tile reveal">
+          <a href="#pressurelog">
+            <img src="img/pressurelog/icon-240.webp" alt="" width="64" height="64">
+            <span><strong>PressureLog</strong><span>Blood pressure log</span></span>
+            <span class="pill">Coming soon</span>
+          </a>
+        </li>
+        <li class="app-tile next reveal" aria-label="Next app, in the works">
+          <span class="ghost-icon" aria-hidden="true"></span>
+          <span><strong>Next app</strong><span>In the works</span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PRESSURELOG ============ -->
+  <section class="pl-hero tone-dark" id="pressurelog" aria-labelledby="pl-h">
+    <div class="wrap center">
+      <img class="app-icon reveal" src="img/pressurelog/icon-240.webp" alt="PressureLog app icon" width="104" height="104">
+      <p class="eyebrow reveal">PressureLog</p>
+      <h2 id="pl-h" class="h-xl reveal">Your blood pressure,<br class="wide"> in one calm place.</h2>
+      <p class="lead reveal">Log a reading in seconds. Share a clear one-page report with your doctor.</p>
+      <p class="reveal"><span class="pill pill-dark">Coming soon to iPhone</span></p>
+    </div>
+    <div class="trio" data-trio>
+      <figure class="phone side left">
+        <img src="img/pressurelog/log.webp" width="732" height="1640" alt="PressureLog's New reading screen: boxes for the top number 138, bottom number 86 and pulse 72 above a large number keypad.">
+      </figure>
+      <figure class="phone main">
+        <img src="img/pressurelog/history.webp" width="732" height="1640" alt="PressureLog's Readings screen: a 7-day average of 135 over 84, then a list of readings by day, each with its time, pulse and a label such as Elevated.">
+      </figure>
+      <figure class="phone side right">
+        <img src="img/pressurelog/report.webp" width="732" height="1640" alt="PressureLog's report preview: a one-page PDF with averages, a chart and a table of readings, with a Share PDF button.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature tone-soft" aria-labelledby="f-log">
+    <div class="wrap split">
+      <div class="copy reveal">
+        <p class="eyebrow teal">Log</p>
+        <h2 id="f-log" class="h-lg">Three numbers.<br>A few taps.</h2>
+        <p class="lead">Type the top number, the bottom number and your pulse straight from your cuff. Big keys, big digits, and the time fills itself in.</p>
+      </div>
+      <figure class="phone reveal">
+        <img src="img/pressurelog/log.webp" width="732" height="1640" loading="lazy" alt="The New reading screen with 138, 86 and 72 filled in and a Stage 1 label shown under the numbers.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature tone-dark" aria-labelledby="f-trends">
+    <div class="wrap split flip">
+      <div class="copy reveal">
+        <p class="eyebrow teal">Trends</p>
+        <h2 id="f-trends" class="h-lg">See the pattern, not just the number.</h2>
+        <p class="lead">Charts for 7, 30 and 90 days, with morning and evening averages side by side.</p>
+      </div>
+      <figure class="phone reveal">
+        <img src="img/pressurelog/trends-dark.webp" width="732" height="1640" loading="lazy" alt="The Trends screen in dark mode: a 30-day chart of top and bottom numbers, with average, morning, evening, highest and lowest readings below.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="feature" aria-labelledby="f-report">
+    <div class="wrap split">
+      <div class="copy reveal">
+        <p class="eyebrow teal">Doctor report</p>
+        <h2 id="f-report" class="h-lg">One page your doctor can read in a minute.</h2>
+        <p class="lead">Averages, a chart and every reading on a single letter-size PDF. Print it, email it or AirDrop it.</p>
+      </div>
+      <figure class="phone reveal">
+        <img src="img/pressurelog/report.webp" width="732" height="1640" loading="lazy" alt="The report preview: a one-page PDF titled Blood pressure readings with averages, a chart and a table.">
+      </figure>
+    </div>
+  </section>
+
+  <section class="bento-sec tone-soft" aria-labelledby="f-small">
+    <div class="wrap">
+      <h2 id="f-small" class="h-lg center reveal">Thoughtful in the small things.</h2>
+      <div class="bento">
+        <article class="tile tall reveal">
+          <div class="tile-copy">
+            <h3>Labels in plain words</h3>
+            <p>Each reading gets a label from the 2025 American Heart Association ranges, shown with words and bars, not color alone. Tap it to see what it means.</p>
+          </div>
+          <div class="tile-shot"><img src="img/pressurelog/labels.webp" width="732" height="1640" loading="lazy" alt="The What the labels mean screen, listing Normal, Elevated, Stage 1 and Stage 2 with the number range for each."></div>
+        </article>
+        <article class="tile reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.1 0 3.6 1.2 4.4 2.6.8-1.4 2.3-2.6 4.4-2.6 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
+          <h3>Works with Apple Health</h3>
+          <p>Bring in readings your cuff's app saved to Health, and save new ones there if you choose.</p>
+        </article>
+        <article class="tile reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.5 2.5 0 0 0 2.4-2h-4.8a2.5 2.5 0 0 0 2.4 2zm7-5-1.7-1.7V10a5.3 5.3 0 0 0-4.3-5.2V4a1 1 0 0 0-2 0v.8A5.3 5.3 0 0 0 6.7 10v5.3L5 17v1h14v-1z"/></svg>
+          <h3>Gentle reminders</h3>
+          <p>Pick a morning and an evening time. That's the whole setup.</p>
+        </article>
+        <article class="tile reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h11v3h-4v12H7V8H3zm11 6h8v2.5h-2.6V20h-2.8v-6.5H14z"/></svg>
+          <h3>Big, readable text</h3>
+          <p>Designed for the largest iPhone text sizes and VoiceOver, with buttons that are easy to hit.</p>
+        </article>
+        <article class="tile reveal">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.6 8 11 4.6-1.4 8-6 8-11V5zm-1.2 14.2-3.5-3.5 1.4-1.4 2.1 2.1 4.8-4.8 1.4 1.4z"/></svg>
+          <h3>No account</h3>
+          <p>No sign-up, no email, no password. Open it and start.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="privacy" class="privacy" aria-labelledby="privacy-h">
+  <section class="pricing" aria-labelledby="f-price">
     <div class="wrap">
-      <p class="kicker">Privacy</p>
-      <h2 id="privacy-h">Privacy, in plain words</h2>
-      <p class="sub">A short summary of how this website and our apps treat your information.</p>
-      <dl>
-        <div>
-          <dt>This website</dt>
-          <dd>No cookies, no analytics, no trackers, no forms. If you email us, we use your message only to reply to you.</dd>
-        </div>
-        <div>
-          <dt>Health data in PressureLog</dt>
-          <dd>Your readings and notes are stored only on your iPhone. They are never sent to us or to any other company. If you turn on Apple Health, the app reads and writes blood pressure and heart rate in Health on your phone, and Health data is never used for analytics or advertising.</dd>
-        </div>
-        <div>
-          <dt>Purchases</dt>
-          <dd>Apple handles payment. We use RevenueCat to check whether you have a subscription, using an anonymous ID. We never see your name, email or card.</dd>
-        </div>
-        <div>
-          <dt>App usage statistics</dt>
-          <dd>We use TelemetryDeck, a privacy-first analytics service, to count things like "a report was made". It uses an anonymous, hashed ID and never receives a reading, a note or anything that identifies you. No tracking and no ads.</dd>
-        </div>
-        <div>
-          <dt>Children</dt>
-          <dd>Our apps are not made for children under 13, and we don't knowingly collect information from them.</dd>
-        </div>
-      </dl>
-      <p class="note">This is a summary. Read the full <a href="pressurelog/privacy/index.html">PressureLog privacy policy</a>, <a href="pressurelog/terms/index.html">PressureLog terms</a> and our <a href="privacy/index.html">company privacy policy</a>. Questions? Email <a href="mailto:hello@clearpine.app">hello@clearpine.app</a>.</p>
+      <h2 id="f-price" class="h-lg center reveal">Free to log.<br>Plus when you need it.</h2>
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Free</h3>
+          <p class="price">$0</p>
+          <ul class="checks">
+            <li>Log readings and see your history</li>
+            <li>Plain-word labels</li>
+            <li>Reminders</li>
+            <li>Apple Health</li>
+            <li>CSV export</li>
+          </ul>
+        </article>
+        <article class="plan plus reveal">
+          <h3>PressureLog Plus</h3>
+          <p class="price">$34.99<span>/year</span></p>
+          <p class="price-alt">14 days free, then yearly. Or $4.99 a month, or $79.99 once.</p>
+          <ul class="checks">
+            <li>Everything in Free</li>
+            <li>One-page doctor report (PDF)</li>
+            <li>7, 30 and 90 day trend charts</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fine center reveal">We remind you 2 days before a free trial ends. Cancel any time in iPhone Settings.<br>PressureLog is a log, not a medical device. It doesn't measure blood pressure, diagnose or give medical advice.</p>
+      <p class="links center reveal"><a href="pressurelog/support/">Support</a><a href="pressurelog/privacy/">Privacy</a><a href="pressurelog/terms/">Terms</a></p>
     </div>
   </section>
 
-  <section id="contact" class="contact" aria-labelledby="contact-h">
+  <!-- ============ STUDIO ============ -->
+  <section class="promise tone-pine" id="promise" aria-labelledby="promise-h">
     <div class="wrap">
-      <p class="kicker" style="color:var(--sage)">Contact</p>
-      <h2 id="contact-h">Say hello</h2>
-      <p class="sub">Questions, feedback, support or press. A real person reads every email, usually within two business days.</p>
-      <p><a class="mail" href="mailto:hello@clearpine.app">hello@clearpine.app</a></p>
-      <div class="grid three" style="margin-top:2rem">
-        <div class="card"><h3>Support</h3><p>Tell us which app, your iPhone model and what happened. Screenshots help.</p></div>
-        <div class="card"><h3>Subscriptions</h3><p>Manage or cancel any time in iPhone Settings › your name › Subscriptions.</p></div>
-        <div class="card"><h3>Company</h3><p>Clearpine LLC, a Florida limited liability company.</p></div>
+      <p class="eyebrow sage reveal">Our promise</p>
+      <h2 id="promise-h" class="h-lg reveal">Three rules in every app we make.</h2>
+      <ol class="rules">
+        <li class="reveal"><span class="num" aria-hidden="true">01</span><h3>Simple on purpose.</h3><p>Each app does one job. Big text, few screens, nothing to learn.</p></li>
+        <li class="reveal"><span class="num" aria-hidden="true">02</span><h3>Your data stays yours.</h3><p>Personal data lives on your device. No accounts, no ads, no selling your information.</p></li>
+        <li class="reveal"><span class="num" aria-hidden="true">03</span><h3>Fair, clear pricing.</h3><p>A useful free version, prices up front, a reminder before any trial ends, and cancelling is one tap.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="privacy-h">
+    <div class="wrap">
+      <h2 id="privacy-h" class="h-lg center reveal">Privacy, in plain words.</h2>
+      <p class="lead center reveal narrow">How this website and our apps treat your information.</p>
+      <div class="facts">
+        <div class="fact reveal"><h3>This website</h3><p>No cookies, no analytics, no trackers, no forms. If you email us, we use your message only to reply.</p></div>
+        <div class="fact reveal"><h3>Health data in PressureLog</h3><p>Your readings and notes are stored only on your iPhone and never sent to us or any other company. If you turn on Apple Health, the app reads and writes blood pressure and heart rate in Health on your phone. Health data is never used for analytics or advertising.</p></div>
+        <div class="fact reveal"><h3>Purchases</h3><p>Apple handles payment. We use RevenueCat to check whether you have a subscription, with an anonymous ID. We never see your name, email or card.</p></div>
+        <div class="fact reveal"><h3>App usage statistics</h3><p>TelemetryDeck, a privacy-first service, counts things like "a report was made" with an anonymous, hashed ID. It never receives a reading, a note or anything that identifies you.</p></div>
+        <div class="fact reveal"><h3>Children</h3><p>Our apps are not made for children under 13, and we don't knowingly collect information from them.</p></div>
+        <div class="fact reveal"><h3>The full policies</h3><p><a href="pressurelog/privacy/">PressureLog privacy policy</a><br><a href="pressurelog/terms/">PressureLog terms</a><br><a href="privacy/">Company privacy policy</a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact tone-dark" id="contact" aria-labelledby="contact-h">
+    <div class="wrap center">
+      <h2 id="contact-h" class="h-xl reveal">Say hello.</h2>
+      <p class="lead reveal">Questions, feedback, support or press. A real person reads every email, usually within two business days.</p>
+      <p class="reveal"><a class="mail" href="mailto:hello@clearpine.app">hello@clearpine.app</a></p>
+      <div class="mini reveal">
+        <div><h3>Support</h3><p>Tell us which app, your iPhone model and what happened. Screenshots help.</p></div>
+        <div><h3>Subscriptions</h3><p>Manage or cancel in iPhone Settings › your name › Subscriptions.</p></div>
+        <div><h3>Company</h3><p>Clearpine LLC, a Florida limited liability company.</p></div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <span>© 2026 Clearpine LLC. All rights reserved.</span>
-    <span><a href="privacy/index.html">Privacy</a> · <a href="pressurelog/support/index.html">PressureLog support</a></span>
-    <span>Apple, iPhone, Apple Health and App Store are trademarks of Apple Inc.</span>
+    <nav aria-label="Legal and support">
+      <a href="privacy/">Company privacy</a>
+      <a href="pressurelog/privacy/">PressureLog privacy</a>
+      <a href="pressurelog/terms/">PressureLog terms</a>
+      <a href="pressurelog/support/">PressureLog support</a>
+    </nav>
+    <p>© 2026 Clearpine LLC. All rights reserved.</p>
+    <p>Apple, iPhone, Apple Health and App Store are trademarks of Apple Inc. Screens show an app in development and may change.</p>
   </div>
 </footer>
+
+<script src="js/reveal.js" defer></script>
 </body>
 </html>
